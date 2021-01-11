@@ -1,1 +1,2 @@
-Welcome to the homepage wiki!
+### Ruy Hoshi
+Homepage of famous street fighter, legend, hero!
